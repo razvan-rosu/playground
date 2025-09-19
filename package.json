@@ -1,0 +1,17 @@
+{
+  "name": "grubby-graham",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@webcomponents/custom-elements": "^1.6.0",
+    "astro": "^5.13.9",
+    "happy-dom": "^18.0.1",
+    "jsdom": "^27.0.0"
+  }
+}
